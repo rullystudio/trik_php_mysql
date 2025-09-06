@@ -9,4 +9,4 @@
                   /  //  /   //  /
                   \_____/\______/
 
-Terima Kasih sudah follow, Like & Subscribe untuk project selanjutnya
+Terima Kasih sudah follow, Like & Subscribe untuk project selanjutnya 
